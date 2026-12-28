@@ -1,0 +1,36 @@
+theme,item,thesis_source,x,n,thesis_percent,recomputed_percent,difference
+General,Male,Fig. 3,15,20,75.0,75.0,0.0
+General,Urban residence,Fig. 5,13,20,65.0,65.0,0.0
+General,Married,Fig. 6,12,20,60.0,60.0,0.0
+General,Prosthesis for more than 2 years,Fig. 8,9,20,45.0,45.0,0.0
+General,Prosthesis for 1 year,Fig. 8,8,20,40.0,40.0,0.0
+General,Prosthesis for 6 months,Fig. 8,3,20,15.0,15.0,0.0
+General,Felt fully ready to return to social life,Fig. 9,13,20,65.0,65.0,0.0
+Domestic,Uses the toilet alone,Fig. 10,20,20,100.0,100.0,0.0
+Domestic,Washes alone,Fig. 11,20,20,100.0,100.0,0.0
+Domestic,Does housework alone,Fig. 12,15,20,75.0,75.0,0.0
+Domestic,Uses kitchen equipment,Fig. 13,17,20,85.0,85.0,0.0
+Domestic,Prepares meals alone,Fig. 14,18,20,90.0,90.0,0.0
+Domestic,Dresses alone,Fig. 15,20,20,100.0,100.0,0.0
+Domestic,Uses stairs alone,Fig. 16,18,20,90.0,90.0,0.0
+Domestic,Moves around indoors,Fig. 17,17,20,85.0,85.0,0.0
+Domestic,Has fallen with the prosthesis,Fig. 18,12,20,60.0,60.0,0.0
+Domestic,Gets up alone after a fall (fallers only),Fig. 19,8,12,70.0,66.7,-3.3
+Domestic,Picks up objects from the floor,Fig. 20,17,20,85.0,85.0,0.0
+Outside the home,Shops alone,Fig. 21,16,20,80.0,80.0,0.0
+Outside the home,Walks outside without help,Fig. 22,15,20,75.0,75.0,0.0
+Outside the home,Walks less than 1 km a day,Fig. 23,5,20,25.0,25.0,0.0
+Outside the home,Walks 1 to 2 km a day,Fig. 23,11,20,55.0,55.0,0.0
+Outside the home,Walks more than 2 km a day,Fig. 23,4,20,20.0,20.0,0.0
+Outside the home,Walks without stopping,Fig. 24,14,20,70.0,70.0,0.0
+Outside the home,Walking speed and quality fit daily tasks,Fig. 25,14,20,70.0,70.0,0.0
+Outside the home,Able to drive,Fig. 26,9,20,45.0,45.0,0.0
+Outside the home,Uses public transport without help,Fig. 28,16,20,80.0,80.0,0.0
+Outside the home,Working,Fig. 29,8,20,40.0,40.0,0.0
+Outside the home,Works standing (workers only),Fig. 31,3,8,37.5,37.5,0.0
+Outside the home,Works sitting (workers only),Fig. 31,3,8,37.5,37.5,0.0
+Outside the home,Works in both positions (workers only),Fig. 31,2,8,25.0,25.0,0.0
+Outside the home,Works 8 hours a day (workers only),Fig. 32,4,8,50.0,50.0,0.0
+Leisure,Had hobbies before amputation,Fig. 33,10,20,50.0,50.0,0.0
+Leisure,Has hobbies with the prosthesis,Fig. 35,1,20,5.0,5.0,0.0
+Leisure,Can travel alone,Fig. 36,18,20,90.0,90.0,0.0

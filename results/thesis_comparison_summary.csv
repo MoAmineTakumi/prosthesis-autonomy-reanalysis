@@ -1,0 +1,7 @@
+measure,thesis_source,thesis_value,recomputed_value,note,difference
+Mean age (years),p. 34 text,52.0,55.8,Thesis text is wrong: its own Figure 4 also gives 55.8,3.8
+"Domestic score: published percentages, 11 items",Abstract,85.45,85.45,Reproduces the thesis,0.0
+"Domestic score: recomputed, 11 items",Abstract,85.45,85.15,"'Gets up after a fall' is 66.7%, not 70%",-0.3
+"Domestic score: recomputed, fall item removed (10 items)",Abstract,85.45,87.67,Having fallen is not autonomy,2.22
+Outside-the-home score: 7 yes/no items,Abstract,62.77,65.71,Not reproduced: the thesis does not say which items it used,2.94
+Leisure score: 2 items,Abstract,47.5,47.5,Mean of two very different items (5% and 90%),0.0
