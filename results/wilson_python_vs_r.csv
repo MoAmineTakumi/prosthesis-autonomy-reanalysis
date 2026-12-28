@@ -1,0 +1,22 @@
+"theme","item","x","n","percent","low_python","high_python","low_r","high_r","max_difference"
+"Domestic","Uses the toilet alone",20,20,100,83.8875,100,83.8875,100,0
+"Domestic","Washes alone",20,20,100,83.8875,100,83.8875,100,0
+"Domestic","Does housework alone",15,20,75,53.1299,88.8138,53.1299,88.8138,0
+"Domestic","Uses kitchen equipment",17,20,85,63.9581,94.7631,63.9581,94.7631,0
+"Domestic","Prepares meals alone",18,20,90,69.8966,97.2134,69.8966,97.2134,0
+"Domestic","Dresses alone",20,20,100,83.8875,100,83.8875,100,0
+"Domestic","Uses stairs alone",18,20,90,69.8966,97.2134,69.8966,97.2134,0
+"Domestic","Moves around indoors",17,20,85,63.9581,94.7631,63.9581,94.7631,0
+"Domestic","Has fallen with the prosthesis",12,20,60,38.6582,78.1193,38.6582,78.1193,0
+"Domestic","Gets up alone after a fall (fallers only)",8,12,66.7,39.0622,86.188,39.0622,86.188,0
+"Domestic","Picks up objects from the floor",17,20,85,63.9581,94.7631,63.9581,94.7631,0
+"Outside the home","Shops alone",16,20,80,58.3983,91.9342,58.3983,91.9342,0
+"Outside the home","Walks outside without help",15,20,75,53.1299,88.8138,53.1299,88.8138,0
+"Outside the home","Walks without stopping",14,20,70,48.1027,85.4523,48.1027,85.4523,0
+"Outside the home","Walking speed and quality fit daily tasks",14,20,70,48.1027,85.4523,48.1027,85.4523,0
+"Outside the home","Able to drive",9,20,45,25.8198,65.7915,25.8198,65.7915,0
+"Outside the home","Uses public transport without help",16,20,80,58.3983,91.9342,58.3983,91.9342,0
+"Outside the home","Working",8,20,40,21.8807,61.3418,21.8807,61.3418,0
+"Leisure","Had hobbies before amputation",10,20,50,29.9298,70.0702,29.9298,70.0702,0
+"Leisure","Has hobbies with the prosthesis",1,20,5,0.8881,23.6131,0.8881,23.6131,0
+"Leisure","Can travel alone",18,20,90,69.8966,97.2134,69.8966,97.2134,0
