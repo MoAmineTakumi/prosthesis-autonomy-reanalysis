@@ -1,0 +1,15 @@
+# Patient-level data: never publish
+data/
+*.xlsx
+*.xls
+*.csv
+*.pdf
+# Aggregate result tables are safe to publish
+!results/*.csv
+# Python / R / editor files
+__pycache__/
+.venv/
+.Rhistory
+.RData
+Rplots.pdf
+.vscode/
