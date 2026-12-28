@@ -41,7 +41,7 @@ ax.tick_params(length=0)
 ax.spines[:].set_visible(False)
 ax.set_title("Patients out of 5 giving each answer, by amputation level",
              loc="left", fontweight="bold", pad=14)
-ax.set_xlabel("Warning: only 5 patients per group. One patient = 20 percentage points. "
+ax.set_xlabel("Warning: only 5 patients per group. One patient = 20 percentage points.\n"
               "Do not compare groups.", labelpad=10)
 fig.savefig("results/fig2_by_amputation_level.png", dpi=200, facecolor="white")
 print("Saved 2 charts in results/")
